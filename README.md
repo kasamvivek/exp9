@@ -141,12 +141,53 @@ sessionStorage.clear();
 
 ## 📸 Screenshots Included
 
-* Login UI
-* USER accessing user endpoint
-* USER denied admin access
-* ADMIN accessing admin endpoint
-* Session storage (role display)
-* Unauthorized access handling
+## 📸 Screenshots
+
+### 🔐 Login UI
+
+![Login UI](./screenshots/login-ui.png)
+
+---
+
+### 👤 USER Dashboard
+
+![User Dashboard](./screenshots/user-dashboard.png)
+
+---
+
+### 👤 USER accessing user endpoint
+
+![User API Response](./screenshots/user-api-response.png)
+
+---
+
+### 🚫 USER denied access to admin endpoint
+
+![Access Denied](./screenshots/access-denied.png)
+
+---
+
+### 🛡️ ADMIN Dashboard
+
+![Admin Dashboard](./screenshots/admin-dashboard.png)
+
+---
+
+### 🛡️ ADMIN accessing admin endpoint
+
+![Admin API Response](./screenshots/admin-api-response.png)
+
+---
+
+### 💾 Session Storage (USER)
+
+![Session Storage User](./screenshots/session-storage.png)
+
+---
+
+### 💾 Session Storage (ADMIN)
+
+![Session Storage Admin](./screenshots/session-storage-admin.png)
 
 ---
 
